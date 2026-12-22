@@ -1,0 +1,16 @@
+{
+  "inter_every": 2,
+  "inter_gap_s": 120,
+  "inter_from_fare": 4,
+  "x2_secs": 20,
+  "daily_base": 300,
+  "goal_rides": 6,
+  "goal_pay": 1500,
+  "rescue_s": 8,
+  "latest_code": 10,
+  "upd_on": 1,
+  "force_below": 0,
+  "msg_id": "",
+  "msg_en": "",
+  "msg_ta": ""
+}
